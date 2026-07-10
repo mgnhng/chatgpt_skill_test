@@ -1,0 +1,31 @@
+# Build outputs
+*.o
+*.pic.o
+*.so
+*.dylib
+*.dll
+*.exe
+hello_world
+
+# Python cache and packaging artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Keep agent skills tracked.
+!.agents/
+!.agents/skills/
+!.agents/skills/**
